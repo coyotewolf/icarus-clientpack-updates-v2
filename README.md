@@ -2,13 +2,23 @@
 
 Windows x64 · 繁體中文 · 遊戲 3.1.0.161510（Steam 27305688）
 
-**[下載 V2.0.0 一鍵安裝程式](https://github.com/coyotewolf/icarus-clientpack-updates-v2/releases/download/manager-v2.0.0/ICARUS-Manager-Setup.exe)**　｜　[完整模組包 2.0.0](https://github.com/coyotewolf/icarus-clientpack-updates-v2/releases/download/client-2026121701/ICARUS-ClientPack-2.0.0-161510.zip)
+**[下載 V2.0.2 一鍵安裝程式](https://github.com/coyotewolf/icarus-clientpack-updates-v2/releases/download/manager-v2.0.2/ICARUS-Manager-Setup.exe)**　｜　[完整模組包 2.0.2](https://github.com/coyotewolf/icarus-clientpack-updates-v2/releases/download/client-2026121703/ICARUS-ClientPack-2.0.2-161510.zip)
 
 安裝程式已內含完整模組包，一般玩家只需下載 EXE。請先關閉遊戲並備份個人模組設定。若勾選 Steam 整合，安裝時會重新啟動 Steam。
 
 - 已有 1.5.5 或更早的 V1 管理器時，手動執行 V2 安裝程式，選「安裝新版」移除舊版並接續安裝。
 - 已移除舊版或首次使用時，選「一鍵安裝」。
 - V1 不會自動升至 V2。V2 使用獨立更新來源和 RSA 公鑰，保留 Steam 啟動檢查、手動更新與失敗復原。
+
+## 2.0.2 更新紀錄
+
+- 管理器與模組包皆為 2.0.2。公開版 2.0.0 可直接升級，無須安裝測試版 2.0.1。
+- QuickJoin 0.3.4 在私人伺服器歷史頁自動查詢 Abaaba。找到時顯示原版伺服器列，查詢失敗可手動重試。模組不寫入 Steam 歷史與探勘存檔。
+- 更新伺服器位址。介面遮蔽無法隱藏網路連線與遊戲日誌中的 IP。
+- 安裝器手動選取含舊版模組紀錄的目錄時，會辨識舊版並顯示「安裝新版」。
+- 管理器已是最新版時，按「檢查更新」也可確認立即更新模組包。
+
+請先關閉遊戲。已連結 Steam 且啟用自動更新的 2.0.0 玩家可直接從 Steam 啟動。也可在管理器按「檢查更新」，完成管理器升級後再檢查一次模組包。若曾安裝同版號的本機測試版，請手動使用正式安裝程式。V1 不會自動升級到 V2。
 
 ## 2.0.0 更新紀錄
 
