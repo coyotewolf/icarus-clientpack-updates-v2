@@ -1,14 +1,27 @@
 # ICARUS 客戶端管理器 V2
 
-Windows x64 · 繁體中文 · 遊戲 3.1.0.161510（Steam 27305688）
+Windows x64 · 繁體中文 · 遊戲 3.1.1.161784（Steam 27435392）
 
-**[下載 V2.0.2 一鍵安裝程式](https://github.com/coyotewolf/icarus-clientpack-updates-v2/releases/download/manager-v2.0.2/ICARUS-Manager-Setup.exe)**　｜　[完整模組包 2.0.2](https://github.com/coyotewolf/icarus-clientpack-updates-v2/releases/download/client-2026121703/ICARUS-ClientPack-2.0.2-161510.zip)
+**[下載 V2.0.5 一鍵安裝程式](https://github.com/coyotewolf/icarus-clientpack-updates-v2/releases/download/manager-v2.0.5/ICARUS-Manager-Setup.exe)**　｜　[完整模組包 2.0.4](https://github.com/coyotewolf/icarus-clientpack-updates-v2/releases/download/client-2026121801/ICARUS-ClientPack-2.0.4-161784.zip)
 
 安裝程式已內含完整模組包，一般玩家只需下載 EXE。請先關閉遊戲並備份個人模組設定。若勾選 Steam 整合，安裝時會重新啟動 Steam。
 
 - 已有 1.5.5 或更早的 V1 管理器時，手動執行 V2 安裝程式，選「安裝新版」移除舊版並接續安裝。
 - 已移除舊版或首次使用時，選「一鍵安裝」。
 - V1 不會自動升至 V2。V2 使用獨立更新來源和 RSA 公鑰，保留 Steam 啟動檢查、手動更新與失敗復原。
+
+## 管理器 2.0.5 與模組包 2.0.4
+
+適用於 ICARUS Week 263（3.1.1.161784）。一般玩家下載 ICARUS-Manager-Setup.exe 即可，安裝程式已內含完整模組包。
+
+- 透過管理器或已連結的 Steam 啟動時，檢查官方 data.pak。資料有變動才重建整合包與萊卡修正的 15 張資料表。保留官方新物品，套用減重 95%、堆疊 10 倍、背包、電梯、繁殖和地圖圖示設定。
+- 加入深岩護甲五件裝備資料，更新 25 筆繁中內容。沿用正式版 2.0.2 的小地圖與快速加入。
+- 重建時先解包比對再套用，備份位於遊戲目錄 IcarusModBackupsV2\ClientUpdater。遇到同名物品、資料結構衝突或本機 PAK 修改，請保留備份並檢查提示。
+- 移除時把新安裝的檔案移入備份。早期本機 2.0.1 安裝紀錄增加移除相容檢查。
+
+請先關閉遊戲。V2 玩家可在管理器檢查更新，管理器升級後再檢查一次模組包。若暫停自動更新，可手動執行新版安裝程式。多人伺服器也需要相容資料。動態重建僅涵蓋資料表，後續新版的翻譯、藍圖與 Lua 相容性仍需另行確認。
+
+內含 repak，授權文件以 repakMIT、repakApache 資源內嵌。
 
 ## 2.0.2 更新紀錄
 
