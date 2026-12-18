@@ -2,13 +2,17 @@
 
 Windows x64 · 繁體中文 · 遊戲 3.1.1.161784（Steam 27435392）
 
-**[下載 V2.0.5 一鍵安裝程式](https://github.com/coyotewolf/icarus-clientpack-updates-v2/releases/download/manager-v2.0.5/ICARUS-Manager-Setup.exe)**　｜　[完整模組包 2.0.4](https://github.com/coyotewolf/icarus-clientpack-updates-v2/releases/download/client-2026121801/ICARUS-ClientPack-2.0.4-161784.zip)
+**[下載 V2.0.6 一鍵安裝程式](https://github.com/coyotewolf/icarus-clientpack-updates-v2/releases/download/manager-v2.0.6/ICARUS-Manager-Setup.exe)**　｜　[完整模組包 2.0.5](https://github.com/coyotewolf/icarus-clientpack-updates-v2/releases/download/client-2026121802/ICARUS-ClientPack-2.0.5-161784.zip)
 
 安裝程式已內含完整模組包，一般玩家只需下載 EXE。請先關閉遊戲並備份個人模組設定。若勾選 Steam 整合，安裝時會重新啟動 Steam。
 
 - 已有 1.5.5 或更早的 V1 管理器時，手動執行 V2 安裝程式，選「安裝新版」移除舊版並接續安裝。
 - 已移除舊版或首次使用時，選「一鍵安裝」。
 - V1 不會自動升至 V2。V2 使用獨立更新來源和 RSA 公鑰，保留 Steam 啟動檢查、手動更新與失敗復原。
+
+## 管理器 2.0.6 與模組包 2.0.5
+
+QuickJoin 0.4.0 在專用伺服器歷史紀錄提供 Abaaba Server 0.1.0 和 Cook Server。兩台依序搜尋，可分別重試，並保留其他歷史紀錄。
 
 ## 管理器 2.0.5 與模組包 2.0.4
 
