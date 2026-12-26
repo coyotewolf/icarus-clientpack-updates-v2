@@ -2,7 +2,16 @@
 
 Windows x64 · 繁體中文 · 遊戲 3.1.2.161811（Steam 27490282）
 
-**[下載 V2.0.9 一鍵安裝程式](https://github.com/coyotewolf/icarus-clientpack-updates-v2/releases/download/manager-v2.0.9/ICARUS-Manager-Setup.exe)**　｜　[完整模組包 2.0.7](https://github.com/coyotewolf/icarus-clientpack-updates-v2/releases/download/client-2026121804/ICARUS-ClientPack-2.0.7-161811.zip)
+**[下載 V2.0.10 一鍵安裝程式](https://github.com/coyotewolf/icarus-clientpack-updates-v2/releases/download/manager-v2.0.10/ICARUS-Manager-Setup.exe)**　｜　[完整模組包 2.0.7](https://github.com/coyotewolf/icarus-clientpack-updates-v2/releases/download/client-2026121804/ICARUS-ClientPack-2.0.7-161811.zip)
+
+## 管理器 2.0.10 與模組包 2.0.7
+
+適用 ICARUS 3.1.2.161811（Steam 27490282）。本次更新管理器，模組包維持 2.0.7。
+
+- 修正已登記 2.0.4 時出現「更新順序不符」。管理器驗證遊戲版本、已登記版本與簽章，使用內建完整包升級，保留備份及回復功能。
+- 完整／精簡開關在舊版模組包上可先檢查更新。更新完成後再點擊即可選擇模式。精簡模式仍需匯入 Deyvid 原檔。
+
+從舊版切換收納模組前，建議先清空擴充袋及鞍袋，備份設定並退出遊戲。按「檢查更新」升級管理器，重新開啟後再按一次「檢查更新」並選「立即更新」，確認總覽顯示「已登記版本 2.0.7」。
 
 ## 管理器 2.0.9 與模組包 2.0.7
 
