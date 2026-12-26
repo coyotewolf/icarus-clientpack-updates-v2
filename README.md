@@ -2,7 +2,17 @@
 
 Windows x64 · 繁體中文 · 遊戲 3.1.2.161811（Steam 27490282）
 
-**[下載 V2.0.12 一鍵安裝程式](https://github.com/coyotewolf/icarus-clientpack-updates-v2/releases/download/manager-v2.0.12/ICARUS-Manager-Setup.exe)**　｜　[完整模組包 2.0.7](https://github.com/coyotewolf/icarus-clientpack-updates-v2/releases/download/client-2026121804/ICARUS-ClientPack-2.0.7-161811.zip)
+**[下載 V2.0.13 一鍵安裝程式](https://github.com/coyotewolf/icarus-clientpack-updates-v2/releases/download/manager-v2.0.13/ICARUS-Manager-Setup.exe)**　｜　[完整模組包 2.0.7](https://github.com/coyotewolf/icarus-clientpack-updates-v2/releases/download/client-2026121804/ICARUS-ClientPack-2.0.7-161811.zip)
+
+## 管理器 2.0.13 與模組包 2.0.7
+
+更新前請先清空坐騎的普通、重型貨格和背包擴充格，存檔後退出遊戲。請與服主確認兩端都已移除 Deyvid，再放回物品。
+
+- 移除 Deyvid 鞍具與背包的下載及匯入入口。管理器更新後，精簡和完整模式都會先備份再移除由管理器匯入且內容未變的原檔。備份保留在遊戲目錄下的 IcarusModBackupsV2/ClientUpdater。
+- 自行放入或修改過的 PAK 會保留。請退出遊戲，備份並移出 mods 資料夾，避免兩端的格數不一致。
+- 適用 ICARUS 3.1.2.161811。完整模組包維持 2.0.7。只下載完整模組 ZIP 的玩家請另行更新管理器。
+
+本次未加入換鞍保護。換鞍前仍請清空貨格。
 
 ## 管理器 2.0.12 與模組包 2.0.7
 
