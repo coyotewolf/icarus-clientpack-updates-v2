@@ -2,7 +2,17 @@
 
 Windows x64 · 繁體中文 · 遊戲 3.1.2.161811（Steam 27490282）
 
-**[下載 V2.0.13 一鍵安裝程式](https://github.com/coyotewolf/icarus-clientpack-updates-v2/releases/download/manager-v2.0.13/ICARUS-Manager-Setup.exe)**　｜　[完整模組包 2.0.7](https://github.com/coyotewolf/icarus-clientpack-updates-v2/releases/download/client-2026121804/ICARUS-ClientPack-2.0.7-161811.zip)
+**[下載 V2.0.14 一鍵安裝程式](https://github.com/coyotewolf/icarus-clientpack-updates-v2/releases/download/manager-v2.0.14/ICARUS-Manager-Setup.exe)**　｜　[完整模組包 2.0.7](https://github.com/coyotewolf/icarus-clientpack-updates-v2/releases/download/client-2026121804/ICARUS-ClientPack-2.0.7-161811.zip)
+
+## 管理器 2.0.14 與模組包 2.0.7
+
+2.0.14 改為先確認再移除 Deyvid。容量可能縮小，請先清空一般貨格、重型貨格和背包擴充格，存檔並退出遊戲。
+
+- 更新管理器後若偵測到管理器匯入的 Deyvid 原檔，請選「備份並移除」。精簡和完整模式都適用。備份保留在遊戲目錄下的 IcarusModBackupsV2/ClientUpdater。
+- 選「稍後處理」或關閉提示會保留原檔。準備好後，再按「檢查更新」。自行放入或修改過的 PAK 請自行備份並移出。
+- 若 2.0.13 已移除 Deyvid，原備份會保留，無需重裝。2.0.13 使用者如仍有未清空的貨格，請先關閉管理器，直接下載本版安裝器。
+
+適用 ICARUS 3.1.2.161811，完整模組包仍為 2.0.7。請確認伺服器也已移除 Deyvid。換鞍前仍需清空貨格。
 
 ## 管理器 2.0.13 與模組包 2.0.7
 
