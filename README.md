@@ -2,7 +2,17 @@
 
 Windows x64 · 繁體中文 · 遊戲 3.1.2.161811（Steam 27490282）
 
-**[下載 V2.0.10 一鍵安裝程式](https://github.com/coyotewolf/icarus-clientpack-updates-v2/releases/download/manager-v2.0.10/ICARUS-Manager-Setup.exe)**　｜　[完整模組包 2.0.7](https://github.com/coyotewolf/icarus-clientpack-updates-v2/releases/download/client-2026121804/ICARUS-ClientPack-2.0.7-161811.zip)
+**[下載 V2.0.11 一鍵安裝程式](https://github.com/coyotewolf/icarus-clientpack-updates-v2/releases/download/manager-v2.0.11/ICARUS-Manager-Setup.exe)**　｜　[完整模組包 2.0.7](https://github.com/coyotewolf/icarus-clientpack-updates-v2/releases/download/client-2026121804/ICARUS-ClientPack-2.0.7-161811.zip)
+
+## 管理器 2.0.11 與模組包 2.0.7
+
+適用 ICARUS 3.1.2.161811（Steam 27490282）。本次升級管理器，模組包維持 2.0.7。
+
+- 首次安裝預設使用精簡模式，啟用 ColorPouches 和繁體中文，暫停 UE4SS。要使用 Lua 模組，可在安裝時取消勾選「使用精簡模組」，或在遊戲關閉時從總覽切回完整。
+- 精簡模式不再需要 Deyvid。安裝或切換時不會下載、匯入或移除這個檔案。需要鞍具與背包調整時，仍可在完整模式的設定中手動匯入。
+- 固定精簡版資料的打包順序，建置時驗證雜湊，避免切換時出現「內建 ColorPouches 驗證失敗」。
+
+已安裝的玩家更新後保留目前模式與個人設定。請先退出遊戲，按「檢查更新」或透過已啟用自動更新的 Steam 啟動。若模組包仍早於 2.0.7，請先清空舊版擴充袋與鞍袋，備份後再升級模組包。
 
 ## 管理器 2.0.10 與模組包 2.0.7
 
