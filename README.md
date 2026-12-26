@@ -2,7 +2,17 @@
 
 Windows x64 · 繁體中文 · 遊戲 3.1.2.161811（Steam 27490282）
 
-**[下載 V2.0.11 一鍵安裝程式](https://github.com/coyotewolf/icarus-clientpack-updates-v2/releases/download/manager-v2.0.11/ICARUS-Manager-Setup.exe)**　｜　[完整模組包 2.0.7](https://github.com/coyotewolf/icarus-clientpack-updates-v2/releases/download/client-2026121804/ICARUS-ClientPack-2.0.7-161811.zip)
+**[下載 V2.0.12 一鍵安裝程式](https://github.com/coyotewolf/icarus-clientpack-updates-v2/releases/download/manager-v2.0.12/ICARUS-Manager-Setup.exe)**　｜　[完整模組包 2.0.7](https://github.com/coyotewolf/icarus-clientpack-updates-v2/releases/download/client-2026121804/ICARUS-ClientPack-2.0.7-161811.zip)
+
+## 管理器 2.0.12 與模組包 2.0.7
+
+適用 ICARUS 3.1.2.161811（Steam 27490282）。本次更新管理器內建的精簡模式，完整模組包維持 2.0.7。
+
+- 修正精簡模式連到使用 ColorPouches v161784 原始合併包的伺服器時，硫化皮革背包顯示成碳釣竿、彩色袋和製作配方錯位的問題。
+- 精簡模式直接使用該版本的物品、容器及配方順序，不需另行勾選。連入使用新版資料表的完整模組伺服器前，請先退出遊戲並切回完整模式。
+- 已使用 2.0.10 或 2.0.11 精簡模式的玩家請先退出遊戲，按「檢查更新」或使用已啟用自動更新的 Steam 啟動。新版會核對並更換舊精簡資料表，保留完整模式備份與個人設定。無須另裝完整 ZIP。
+
+Deyvid 仍為選配，不會自動安裝或移除。若兩端使用不同的鞍具與背包模組，格數可能不同。請先確認容量，再移動物品。
 
 ## 管理器 2.0.11 與模組包 2.0.7
 

@@ -1,13 +1,1 @@
-{
-  "schema": 1,
-  "product": "icarus-clientpack-zhTW",
-  "channel": "stable",
-  "version": "2.0.7",
-  "build": 2026121804,
-  "revision": "ci-2026121804",
-  "fromVersion": "2.0.5",
-  "fromRevision": "ci-2026121802",
-  "gameDataSha256": "266b952b0ca8d8050ba61705ed56417ba59349f26ae5231520541b2224715cd2",
-  "sha256": "d11f9c3aac62bca71a5fdf3aab28e520729fa0d77b58b099b8a34e62d8a82b4d",
-  "signature": "fTHdPGWkXQOn0TVtHG502bmV1stV9wbc4OVthsfNRcwbLaIs1vhHa1lTcyciZfbhhnFSepbr2f0t0h7tWQCBAWfZckC4NmNC3Gv9YDeV/jEDxY3UFvTWfFqTFn9BEWvjbkwTB2oBkk4wIOE3xWxet+q9SD4oaTL8tz2Fb1Da0LsDW1L95hYPwVr+VeVyuGLPsnuJYB+a7PazxqtS4p1iGjtmrXyEz7tsod4IjO2cepxfkT/OF92FPQqfd3lw1IjJPdp91DZhqaXr7WjNdncqZ24qDqi1Wg2EMZ+Nt3a1HnJO0Z0IldnITgttQEkHX0ZXZOpkxEcxsNF4WHglHivPnbRh7knsklFBBYoMCSIf1q6HL4/1/zbY8EL/b1E7wuPsJs/VDt5QJatJvR8NJ0COVZ5dZpqTtrDG2ib1OCnhhoySD4VYzNGXoRvY9fgcHve8Ofi7FdWqK6OaQFWfnIWBhCoUTsfCm30rUztky4A/KhtyJFgclq7x8qtPqLnLqmqD"
-}
+{"schema":1,"product":"icarus-clientpack-zhTW","channel":"stable","version":"2.0.7","build":2026121804,"revision":"ci-2026121804","fromVersion":"2.0.5","fromRevision":"ci-2026121802","gameDataSha256":"266b952b0ca8d8050ba61705ed56417ba59349f26ae5231520541b2224715cd2","sha256":"d11f9c3aac62bca71a5fdf3aab28e520729fa0d77b58b099b8a34e62d8a82b4d","signature":"fTHdPGWkXQOn0TVtHG502bmV1stV9wbc4OVthsfNRcwbLaIs1vhHa1lTcyciZfbhhnFSepbr2f0t0h7tWQCBAWfZckC4NmNC3Gv9YDeV/jEDxY3UFvTWfFqTFn9BEWvjbkwTB2oBkk4wIOE3xWxet+q9SD4oaTL8tz2Fb1Da0LsDW1L95hYPwVr+VeVyuGLPsnuJYB+a7PazxqtS4p1iGjtmrXyEz7tsod4IjO2cepxfkT/OF92FPQqfd3lw1IjJPdp91DZhqaXr7WjNdncqZ24qDqi1Wg2EMZ+Nt3a1HnJO0Z0IldnITgttQEkHX0ZXZOpkxEcxsNF4WHglHivPnbRh7knsklFBBYoMCSIf1q6HL4/1/zbY8EL/b1E7wuPsJs/VDt5QJatJvR8NJ0COVZ5dZpqTtrDG2ib1OCnhhoySD4VYzNGXoRvY9fgcHve8Ofi7FdWqK6OaQFWfnIWBhCoUTsfCm30rUztky4A/KhtyJFgclq7x8qtPqLnLqmqD"}
