@@ -1,8 +1,21 @@
 # ICARUS 客戶端管理器 V2
 
-Windows x64 · 繁體中文 · 遊戲 3.1.1.161784（Steam 27435392）
+Windows x64 · 繁體中文 · 遊戲 3.1.2.161811（Steam 27490282）
 
-**[下載 V2.0.6 一鍵安裝程式](https://github.com/coyotewolf/icarus-clientpack-updates-v2/releases/download/manager-v2.0.6/ICARUS-Manager-Setup.exe)**　｜　[完整模組包 2.0.5](https://github.com/coyotewolf/icarus-clientpack-updates-v2/releases/download/client-2026121802/ICARUS-ClientPack-2.0.5-161784.zip)
+**[下載 V2.0.9 一鍵安裝程式](https://github.com/coyotewolf/icarus-clientpack-updates-v2/releases/download/manager-v2.0.9/ICARUS-Manager-Setup.exe)**　｜　[完整模組包 2.0.7](https://github.com/coyotewolf/icarus-clientpack-updates-v2/releases/download/client-2026121804/ICARUS-ClientPack-2.0.7-161811.zip)
+
+## 管理器 2.0.9 與模組包 2.0.7
+
+適用於 ICARUS 3.1.2.161811（Steam 27490282）。一般玩家請下載管理器的 ICARUS-Manager-Setup.exe，內含模組包 2.0.7。
+
+**更新前請先清空舊版擴充袋和鞍袋，備份個人設定並關閉遊戲。** 已啟用自動更新的 V2 玩家可透過已連結的 Steam 啟動遊戲。管理器和模組包分別檢查，請在模組總覽核對已登記版本。
+
+- 「啟動遊戲」下方新增完整與精簡模組開關。請在關閉遊戲後切換。切回完整模式會還原之前的選用設定。
+- 精簡模式保留 ColorPouches、繁中和 Deyvid，暫停 UE4SS。Deyvid 需自行從[原作者頁面](https://www.nexusmods.com/icarus/mods/258)下載，依提示匯入原始 PAK 或 ZIP。管理器會驗證檔案，未內附該模組。
+- ColorPouches 取代舊版重量、堆疊及收納袋模組。更新繁中翻譯，新增寵物與繁殖面板的繁中物種名稱。
+- MiniMapa 預設不安裝，可在設定選用。舊版隨附的小地圖會移入備份，請留意開啟後的效能影響。
+- 繁殖工具改用遊戲內 Lua 分段運算，移除原本的外部計算程式與 Node.js。保留玩家資料。
+- 改善 Steam 與遊戲分置不同磁碟時的路徑偵測及手動選擇。
 
 安裝程式已內含完整模組包，一般玩家只需下載 EXE。請先關閉遊戲並備份個人模組設定。若勾選 Steam 整合，安裝時會重新啟動 Steam。
 
