@@ -2,6 +2,25 @@
 
 Windows x64 · 繁體中文 · 遊戲 3.1.2.161811（Steam 27490282）
 
+## 管理器 2.1.3 與模組包 2.0.10
+
+**[一鍵離線安裝 2.1.3（內含模組包 2.0.10）](https://github.com/coyotewolf/icarus-clientpack-updates-v2/releases/download/manager-v2.1.3/ICARUS-Manager-Offline-Setup.exe)**
+
+適用於 Windows x64 及 ICARUS 3.1.2.161811（Steam Build 27490282）。
+
+- 新增「隱藏建材鋼筋」，預設關閉。更新管理器和模組包後，先退出遊戲，切換至「完整模組」，再到「設定 → 選用模組」勾選。重新啟動遊戲即可看到效果。取消勾選並重開遊戲可恢復原貌。
+- 混凝土與石灰岩建材會隱藏外露鋼筋、淡化板面暗紋，保留石材紋理、屋頂鐵皮與獨立樑柱。部分邊緣磨損也會減少。這項設定只影響自己的畫面，承重、耐久和碰撞維持原樣。
+- 修正其他目錄的同名遊戲或管理器誤擋啟動、更新與模組維護的問題。效能監測只連接所選目錄的遊戲，切換遊戲位置時會停止原本的監測。
+- 若伺服器已啟用「反轉建材積雪」，玩家不必另外安裝積雪模組，也不必開啟「隱藏建材鋼筋」。
+
+已安裝 V2 的玩家可在退出遊戲後按「檢查更新」。若已連結 Steam 並開啟兩項自動更新，下次從 Steam 啟動遊戲時會依設定更新。只安裝管理器的玩家不會自動加裝模組。
+
+線上更新使用 ICARUS-Manager-Setup.exe。首次安裝或需要完整離線檔時，請選擇檔名含 Offline 的版本。
+
+[附件 SHA-256](https://github.com/coyotewolf/icarus-clientpack-updates-v2/blob/main/SHA256SUMS-v2.txt)
+
+[獨立模組包 2.0.10](https://github.com/coyotewolf/icarus-clientpack-updates-v2/releases/tag/content-2026121807) · [先前的 2.1.0 更新檔案](https://github.com/coyotewolf/icarus-clientpack-updates-v2/tree/ec1139a54945c39b27ad3034f4eb4a61c4814dde)
+
 ## 管理器 2.1.0 與模組包 2.0.8
 
 **[一鍵離線安裝 2.1.0（內含模組包 2.0.8）](https://github.com/coyotewolf/icarus-clientpack-updates-v2/releases/download/manager-v2.1.0/ICARUS-Manager-Offline-Setup.exe)**
@@ -14,7 +33,7 @@ Windows x64 · 繁體中文 · 遊戲 3.1.2.161811（Steam 27490282）
 - 舊版擴充袋或鞍袋使用者請先清空一般、重型貨格及背包擴充格並存檔。仍有 Deyvid 時，請確認伺服器也已移除，再依提示備份並移除。可選「稍後處理」。
 - 本版不改變 V1 更新來源。ICARUS-Manager-Setup.exe 供線上更新使用，離線安裝請選檔名含 Offline 的版本。
 
-[附件 SHA-256](https://github.com/coyotewolf/icarus-clientpack-updates-v2/blob/main/SHA256SUMS-v2.txt)
+[附件 SHA-256](https://github.com/coyotewolf/icarus-clientpack-updates-v2/blob/ec1139a54945c39b27ad3034f4eb4a61c4814dde/SHA256SUMS-v2.txt)
 
 [獨立模組包 2.0.8](https://github.com/coyotewolf/icarus-clientpack-updates-v2/releases/tag/content-2026121805) · [先前的 2.0.x 更新檔案](https://github.com/coyotewolf/icarus-clientpack-updates-v2/tree/f50890209373dfad38b1923c390249fe5818ab0f)
 
