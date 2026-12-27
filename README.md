@@ -2,7 +2,21 @@
 
 Windows x64 · 繁體中文 · 遊戲 3.1.2.161811（Steam 27490282）
 
-**[下載 V2.0.14 一鍵安裝程式](https://github.com/coyotewolf/icarus-clientpack-updates-v2/releases/download/manager-v2.0.14/ICARUS-Manager-Setup.exe)**　｜　[完整模組包 2.0.7](https://github.com/coyotewolf/icarus-clientpack-updates-v2/releases/download/client-2026121804/ICARUS-ClientPack-2.0.7-161811.zip)
+## 管理器 2.1.0 與模組包 2.0.8
+
+**[一鍵離線安裝 2.1.0（內含模組包 2.0.8）](https://github.com/coyotewolf/icarus-clientpack-updates-v2/releases/download/manager-v2.1.0/ICARUS-Manager-Offline-Setup.exe)**
+
+適用於 Windows x64 及 ICARUS 3.1.2.161811（Steam Build 27490282）。
+
+- 已啟用管理器自動更新並連結 Steam 的 V2 玩家，從 Steam 啟動遊戲即可取得新版。也可以退出遊戲後按「檢查更新」。若只安裝了管理器，不會自動加裝模組。
+- 管理器與模組包分開驗簽、下載和更新，兩項自動更新可分別設定。保留原本的管理器更新偏好、模組模式和個人設定。
+- 首次升級會下載已簽章的完整內容，後續只套用需要變更的檔案。請預留下載時間。連線或驗證失敗時保留原安裝。遇到未辨識的修改請先備份，勿強行覆蓋。
+- 舊版擴充袋或鞍袋使用者請先清空一般、重型貨格及背包擴充格並存檔。仍有 Deyvid 時，請確認伺服器也已移除，再依提示備份並移除。可選「稍後處理」。
+- 本版不改變 V1 更新來源。ICARUS-Manager-Setup.exe 供線上更新使用，離線安裝請選檔名含 Offline 的版本。
+
+[附件 SHA-256](https://github.com/coyotewolf/icarus-clientpack-updates-v2/blob/main/SHA256SUMS-v2.txt)
+
+[獨立模組包 2.0.8](https://github.com/coyotewolf/icarus-clientpack-updates-v2/releases/tag/content-2026121805) · [先前的 2.0.x 更新檔案](https://github.com/coyotewolf/icarus-clientpack-updates-v2/tree/f50890209373dfad38b1923c390249fe5818ab0f)
 
 ## 管理器 2.0.14 與模組包 2.0.7
 
@@ -106,4 +120,4 @@ QuickJoin 0.4.0 在專用伺服器歷史紀錄提供 Abaaba Server 0.1.0 和 Coo
 - 調整大小地圖與方向條的標記距離、信標權限及相鄰信標判定。移除傳送點與營火標記，將圈外標記設定獨立成列。
 - 若使用伺服器密碼記憶功能，密碼會以明文存於本機，請勿分享個人設定檔。
 
-這是社群模組。多人遊戲請先確認伺服器相容性。更新清單使用 RSA 簽章，附件摘要見 [SHA256SUMS.txt](SHA256SUMS.txt)。
+這是社群模組。多人遊戲請先確認伺服器相容性。更新清單使用 RSA 簽章，附件摘要見 [SHA256SUMS-v2.txt](SHA256SUMS-v2.txt)。
