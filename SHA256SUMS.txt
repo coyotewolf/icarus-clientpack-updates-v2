@@ -1,2 +1,2 @@
-8f45e9ba577ea14022462cf444773aed10da83fd5ba7e4d7dd4afbf9fb112099  ICARUS-Manager-Setup.exe
+de382de49cebfaa2d7c62fe9e17981be8dbf6529a6a68d8991b065ee85120f47  ICARUS-Manager-Setup.exe
 b67c52133753343ce29acd445eafda685b0200ec9a360f46fcd7b91487e4bcf7  ICARUS-ClientPack-2.0.7-161811.zip
