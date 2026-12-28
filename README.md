@@ -2,6 +2,24 @@
 
 Windows x64 · 繁體中文 · 遊戲 3.1.2.161811（Steam 27490282）
 
+## 管理器 2.1.9 與模組包 2.0.12
+
+**[下載一鍵離線安裝檔 2.1.9（內含模組包 2.0.12）](https://github.com/coyotewolf/icarus-clientpack-updates-v2/releases/download/content-2026121809/ICARUS-Manager-Offline-Setup.exe)**
+
+本次只更新模組包。適用 ICARUS 3.1.2.161811（Steam Build 27490282），管理器維持 2.1.9。
+
+- 「隱藏建材鋼筋」更新為 CleanConcrete 2.0.1。精簡 28 個建材陰影模型，保留鋼筋隱藏效果、補滿的樓梯側邊及原有遠近模型。無須更新伺服器。
+- 保留勾選狀態。精簡模式暫停效果，切回完整模式後依原設定恢復。其他 170 個模組檔案不變。
+- 本機隔離測試確認陰影繪製負擔降低，未測得整體 FPS 明顯提升。
+
+已連結 Steam 並開啟模組包自動更新的玩家，下次從 Steam 啟動時會檢查更新。也可先關閉遊戲，在管理器按「檢查更新」。首次安裝請使用上方離線安裝檔。管理器 2.1.8 以上可讀取此包。
+
+**日後解除安裝時請注意**　若在精簡模式從 2.0.11 更新，管理器 2.1.9 可能在移除模組包時保留新版 PAK。請先切回完整模式，在「設定」取消勾選「隱藏建材鋼筋」，再移除模組包。正常遊玩無須變更設定。
+
+[模組包 2.0.12](https://github.com/coyotewolf/icarus-clientpack-updates-v2/releases/tag/content-2026121809) · [附件 SHA-256](https://github.com/coyotewolf/icarus-clientpack-updates-v2/blob/main/SHA256SUMS-v2.txt)
+
+## 歷史版本
+
 ## 管理器 2.1.9 與模組包 2.0.11
 
 **[下載一鍵離線安裝檔 2.1.9（含模組包 2.0.11）](https://github.com/coyotewolf/icarus-clientpack-updates-v2/releases/download/manager-v2.1.9/ICARUS-Manager-Offline-Setup.exe)**
@@ -17,8 +35,6 @@ Windows x64 · 繁體中文 · 遊戲 3.1.2.161811（Steam 27490282）
 適用於 Windows x64 和 ICARUS 3.1.2.161811（Steam Build 27490282）。
 
 [模組包 2.0.11](https://github.com/coyotewolf/icarus-clientpack-updates-v2/releases/tag/content-2026121808) · [附件 SHA-256](https://github.com/coyotewolf/icarus-clientpack-updates-v2/blob/main/SHA256SUMS-v2.txt)
-
-## 歷史版本
 
 ## 管理器 2.1.8 與模組包 2.0.11
 
