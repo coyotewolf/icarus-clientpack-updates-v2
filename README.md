@@ -2,6 +2,25 @@
 
 Windows x64 · 繁體中文 · 遊戲 3.1.2.161811（Steam 27490282）
 
+## 管理器 2.1.8 與模組包 2.0.11
+
+**[一鍵離線安裝 2.1.8（內含模組包 2.0.11）](https://github.com/coyotewolf/icarus-clientpack-updates-v2/releases/download/manager-v2.1.8/ICARUS-Manager-Offline-Setup.exe)**
+
+適用於 Windows x64 和 ICARUS 3.1.2.161811（Steam Build 27490282）。
+
+- 「設定 → 選用模組 → 隱藏建材鋼筋」改用獨立 PAK，移除混凝土與石灰岩建材的外露鋼筋，補齊並排樓梯的側邊，調整遠近模型與陰影。保留獨立樑柱，無須更新伺服器。
+- 更新時保留原本的勾選狀態，不再強制勾選。新安裝預設勾選。精簡模式暫停效果，切回完整模式時恢復原本的選擇。
+- 管理器會備份並移除先前由管理器安裝且未修改的 CleanConcrete Lua 和啟用檔。若曾手動修改，請先備份並移出衝突檔案後重試。
+- 從管理器啟動遊戲時可選 DX11 或 DX12，並記住上次選擇。直接從 Steam 啟動仍沿用 Steam 的設定。
+
+已安裝 V2 的玩家請先關閉遊戲。在管理器按「檢查更新」，或在已連結 Steam 且已開啟兩項自動更新的情況下從 Steam 啟動。模組包 2.0.11 需要管理器 2.1.8 以上。若只有管理器完成更新，請等模組包更新完成再切換選項。
+
+首次安裝請選檔名含 Offline 的完整安裝檔。ICARUS-Manager-Setup.exe 供管理器線上更新使用。
+
+[模組包 2.0.11](https://github.com/coyotewolf/icarus-clientpack-updates-v2/releases/tag/content-2026121808) · [附件 SHA-256](https://github.com/coyotewolf/icarus-clientpack-updates-v2/blob/main/SHA256SUMS-v2.txt)
+
+## 歷史版本
+
 ## 管理器 2.1.6 與模組包 2.0.10
 
 **[一鍵離線安裝 2.1.6（內含模組包 2.0.10）](https://github.com/coyotewolf/icarus-clientpack-updates-v2/releases/download/manager-v2.1.6/ICARUS-Manager-Offline-Setup.exe)**
@@ -18,7 +37,7 @@ Windows x64 · 繁體中文 · 遊戲 3.1.2.161811（Steam 27490282）
 
 線上更新使用 ICARUS-Manager-Setup.exe。首次安裝或需要完整離線檔時，請選擇檔名含 Offline 的版本。
 
-[附件 SHA-256](https://github.com/coyotewolf/icarus-clientpack-updates-v2/blob/main/SHA256SUMS-v2.txt)
+[附件 SHA-256](https://github.com/coyotewolf/icarus-clientpack-updates-v2/blob/fff98a3f3f2768872d6e77d0100cc5f4a77a01a3/SHA256SUMS-v2.txt)
 
 [獨立模組包 2.0.10](https://github.com/coyotewolf/icarus-clientpack-updates-v2/releases/tag/content-2026121807) · [先前的 2.1.0 更新檔案](https://github.com/coyotewolf/icarus-clientpack-updates-v2/tree/ec1139a54945c39b27ad3034f4eb4a61c4814dde)
 
