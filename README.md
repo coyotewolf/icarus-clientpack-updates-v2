@@ -2,12 +2,13 @@
 
 Windows x64 · 繁體中文 · 遊戲 3.1.2.161811（Steam 27490282）
 
-## 管理器 2.1.3 與模組包 2.0.10
+## 管理器 2.1.4 與模組包 2.0.10
 
-**[一鍵離線安裝 2.1.3（內含模組包 2.0.10）](https://github.com/coyotewolf/icarus-clientpack-updates-v2/releases/download/manager-v2.1.3/ICARUS-Manager-Offline-Setup.exe)**
+**[一鍵離線安裝 2.1.4（內含模組包 2.0.10）](https://github.com/coyotewolf/icarus-clientpack-updates-v2/releases/download/manager-v2.1.4/ICARUS-Manager-Offline-Setup.exe)**
 
 適用於 Windows x64 及 ICARUS 3.1.2.161811（Steam Build 27490282）。
 
+- 修正從 Steam 自動升級管理器時，遊戲可能停在啟動中的問題。已安裝 2.0.10 的玩家可沿用原模組包和偏好。
 - 新增「隱藏建材鋼筋」，預設關閉。更新管理器和模組包後，先退出遊戲，切換至「完整模組」，再到「設定 → 選用模組」勾選。重新啟動遊戲即可看到效果。取消勾選並重開遊戲可恢復原貌。
 - 混凝土與石灰岩建材會隱藏外露鋼筋、淡化板面暗紋，保留石材紋理、屋頂鐵皮與獨立樑柱。部分邊緣磨損也會減少。這項設定只影響自己的畫面，承重、耐久和碰撞維持原樣。
 - 修正其他目錄的同名遊戲或管理器誤擋啟動、更新與模組維護的問題。效能監測只連接所選目錄的遊戲，切換遊戲位置時會停止原本的監測。
