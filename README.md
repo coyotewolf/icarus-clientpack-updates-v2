@@ -2,9 +2,13 @@
 
 Windows x64 · 繁體中文 · 遊戲 3.1.2.161811（Steam 27490282）
 
-## 管理器 2.1.11 與模組包 2.0.16
+## 管理器 2.1.12 與模組包 2.0.16
 
-**[下載一鍵離線安裝檔 2.1.11（含模組包 2.0.16）](https://github.com/coyotewolf/icarus-clientpack-updates-v2/releases/download/content-2026121813/ICARUS-Manager-Offline-Setup.exe)**
+**[下載一鍵離線安裝檔 2.1.12（含模組包 2.0.16）](https://github.com/coyotewolf/icarus-clientpack-updates-v2/releases/download/manager-v2.1.12/ICARUS-Manager-Offline-Setup.exe)**
+
+### 視窗操作
+
+雙擊標題列即可最大化或還原。修正最大化後最小化，再從工作列開啟時視窗可能保持透明的問題。[管理器 2.1.12 發行說明](https://github.com/coyotewolf/icarus-clientpack-updates-v2/releases/tag/manager-v2.1.12)
 
 ### 繁殖管理與寵物指揮官
 
