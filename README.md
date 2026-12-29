@@ -2,21 +2,21 @@
 
 Windows x64 · 繁體中文 · 遊戲 3.1.2.161811（Steam 27490282）
 
-## 管理器 2.1.10 與模組包 2.0.12
+## 管理器 2.1.11 與模組包 2.0.15
 
-**[下載一鍵離線安裝檔 2.1.10（含模組包 2.0.12）](https://github.com/coyotewolf/icarus-clientpack-updates-v2/releases/download/manager-v2.1.10/ICARUS-Manager-Offline-Setup.exe)**
+**[下載一鍵離線安裝檔 2.1.11（含模組包 2.0.15）](https://github.com/coyotewolf/icarus-clientpack-updates-v2/releases/download/manager-v2.1.11/ICARUS-Manager-Offline-Setup.exe)**
 
-修正精簡模式下更新模組包後，解除安裝時可能留下「隱藏建材鋼筋」PAK 的問題。
+完整版已整合 Stack More，無須另行安裝。可堆疊指定疫苗、補給與滿耐久箱櫃。繁殖建議支援最多 2,500 組配對，分批運算並顯示進度。精簡版維持原有設定。
 
-- 已用舊版管理器更新模組包的玩家，只要安裝紀錄仍在，更新管理器後就能直接解除安裝，無須先切回完整模式。
-- 保留玩家自行修改的檔案，並沿用安裝前的備份。若先前已完成解除安裝且紀錄已移除，這次不會依檔名追刪 PAK。
-- 模組包維持 2.0.12，已安裝的玩家無須重新下載模組包。伺服器不需更新。
+- 釣魚台整理會消耗原魚並移除個體數值，請分開存放收藏魚。
+- 加入啟用 Stack More 的主機請使用完整版，先確認主機與玩家皆已更新。停用或改用精簡版前請備份，將新增堆疊拆回單件並用完整理魚。
+- 已連結 Steam 並開啟自動更新的玩家，下次從 Steam 啟動時會檢查新版。也可關閉遊戲後在管理器按「檢查更新」。只更新模組包需管理器 2.1.10 或更新版本。
 
-已連結 Steam 並開啟管理器自動更新的玩家，下次從 Steam 啟動時會檢查新版。也可關閉遊戲後在管理器按「檢查更新」。
-
-[模組包 2.0.12](https://github.com/coyotewolf/icarus-clientpack-updates-v2/releases/tag/content-2026121809) · [附件 SHA-256](https://github.com/coyotewolf/icarus-clientpack-updates-v2/blob/main/SHA256SUMS-v2.txt)
+[模組包 2.0.15](https://github.com/coyotewolf/icarus-clientpack-updates-v2/releases/tag/content-2026121812) · [附件 SHA-256](https://github.com/coyotewolf/icarus-clientpack-updates-v2/blob/main/SHA256SUMS-v2.txt)
 
 ## 歷史版本
+
+- [管理器 2.1.10 與模組包 2.0.12](https://github.com/coyotewolf/icarus-clientpack-updates-v2/releases/tag/manager-v2.1.10) 修正精簡模式下更新後解除安裝可能留下建材 PAK 的問題。
 
 ## 管理器 2.1.9 與模組包 2.0.12
 
