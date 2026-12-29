@@ -2,20 +2,16 @@
 
 Windows x64 · 繁體中文 · 遊戲 3.1.2.161811（Steam 27490282）
 
-## 管理器 2.1.12 與模組包 2.0.16
+## 管理器 2.1.12 與模組包 2.0.17
 
-**[下載一鍵離線安裝檔 2.1.12（含模組包 2.0.16）](https://github.com/coyotewolf/icarus-clientpack-updates-v2/releases/download/manager-v2.1.12/ICARUS-Manager-Offline-Setup.exe)**
+**[下載一鍵離線安裝檔 2.1.12（含模組包 2.0.17）](https://github.com/coyotewolf/icarus-clientpack-updates-v2/releases/download/content-2026121814/ICARUS-Manager-Offline-Setup.exe)**
 
-### 視窗操作
+### MiniMapa 深層礦點與大地圖
 
-雙擊標題列即可最大化或還原。修正最大化後最小化，再從工作列開啟時視窗可能保持透明的問題。[管理器 2.1.12 發行說明](https://github.com/coyotewolf/icarus-clientpack-updates-v2/releases/tag/manager-v2.1.12)
-
-### 繁殖管理與寵物指揮官
-
-- 可以單獨使用 BreedingTool。沒有安裝 Pet 時，名冊、族譜、配對預測與繁殖建議仍可使用。
-- 完整模式下，進入世界後會自動確認玩家和主機的 Pet 召喚功能是否就緒。確認後，配對頁會在你擁有、存活且已成年的本世界親代旁顯示召喚按鈕。
-- 切換世界後會重新確認。等待同步、任一端未啟用 Pet，或舊伺服器無法回報支援時，按鈕會隱藏。這次只更新客戶端，尚未更新的多人伺服器可能暫時看不到按鈕。
-- 保留原有完整／精簡模式和寵物群組設定。精簡模式維持停用 Lua 模組。
+- 修正大地圖漏標。四張地圖共收錄 2,755 個可能生成的深層礦點，實際礦種依世界而定。
+- 開啟大地圖時先顯示快取並核對一次版本，移除開圖期間每秒重查圖示和每 8 秒重新列舉元件的工作。
+- 伺服器可選裝 MiniMapa Sync 1.0.0。登入時取得伺服器已知的礦種，Deep Cycler 完成後更新影響範圍內的變動。啟用後可能顯示玩家尚未探索區域的已知礦種。
+- 無配套或資訊不足時沿用本機辨識。保留既有設定。需要使用時請切換至完整模式，在「設定」勾選 MiniMapa。精簡模式不載入 Lua 模組。
 
 ### 既有功能與更新方式
 
@@ -25,9 +21,11 @@ Windows x64 · 繁體中文 · 遊戲 3.1.2.161811（Steam 27490282）
 - 加入啟用 Stack More 的主機請使用完整版，先確認主機與玩家皆已更新。停用或改用精簡版前請備份，將新增堆疊拆回單件並用完整理魚。
 - 已連結 Steam 並開啟自動更新的玩家，下次從 Steam 啟動時會檢查新版。也可關閉遊戲後在管理器按「檢查更新」。只更新模組包需管理器 2.1.10 或更新版本。
 
-[模組包 2.0.16](https://github.com/coyotewolf/icarus-clientpack-updates-v2/releases/tag/content-2026121813) · [附件 SHA-256](https://github.com/coyotewolf/icarus-clientpack-updates-v2/blob/main/SHA256SUMS-v2.txt)
+[模組包 2.0.17](https://github.com/coyotewolf/icarus-clientpack-updates-v2/releases/tag/content-2026121814) · [附件 SHA-256](https://github.com/coyotewolf/icarus-clientpack-updates-v2/blob/main/SHA256SUMS-v2.txt)
 
 ## 歷史版本
+
+- [管理器 2.1.12](https://github.com/coyotewolf/icarus-clientpack-updates-v2/releases/tag/manager-v2.1.12) 修正視窗還原。[模組包 2.0.16](https://github.com/coyotewolf/icarus-clientpack-updates-v2/releases/tag/content-2026121813) 新增繁殖管理與寵物召喚支援偵測。
 
 - [管理器 2.1.11 與模組包 2.0.15](https://github.com/coyotewolf/icarus-clientpack-updates-v2/releases/tag/manager-v2.1.11) 加入 Stack More 和分批計算的繁殖建議。
 
