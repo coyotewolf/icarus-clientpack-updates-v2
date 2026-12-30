@@ -2,9 +2,17 @@
 
 Windows x64 · 繁體中文 · 遊戲 3.1.2.161811（Steam 27490282）
 
-## 管理器 2.1.12 與模組包 2.0.18
+## 管理器 2.1.13 與模組包 2.0.19
 
-**[下載一鍵離線安裝檔 2.1.12（含模組包 2.0.18）](https://github.com/coyotewolf/icarus-clientpack-updates-v2/releases/download/content-2026121815/ICARUS-Manager-Offline-Setup.exe)**
+**[下載一鍵離線安裝檔 2.1.13（含模組包 2.0.19）](https://github.com/coyotewolf/icarus-clientpack-updates-v2/releases/download/content-2026121816/ICARUS-Manager-Offline-Setup.exe)**
+
+### 核心設定與小地圖更新
+
+管理器新增 CPU 核心選擇，可沿用目前程序、自訂或還原 Windows 預設。系統資料完整時會依額定效能推薦四顆效能核心，優先避開另一端已儲存的核心。未儲存設定時維持原有排程。
+
+小地圖減少重複繪製，改善首次開圖、距離切換後的圖示更新和重複礦點顯示。
+
+[管理器 2.1.13](https://github.com/coyotewolf/icarus-clientpack-updates-v2/releases/tag/manager-v2.1.13)
 
 ### BreedingTool 繁殖牆板與掃描器
 
