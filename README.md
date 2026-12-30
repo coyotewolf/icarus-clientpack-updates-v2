@@ -2,9 +2,15 @@
 
 Windows x64 · 繁體中文 · 遊戲 3.1.2.161811（Steam 27490282）
 
-## 管理器 2.1.12 與模組包 2.0.17
+## 管理器 2.1.12 與模組包 2.0.18
 
-**[下載一鍵離線安裝檔 2.1.12（含模組包 2.0.17）](https://github.com/coyotewolf/icarus-clientpack-updates-v2/releases/download/content-2026121814/ICARUS-Manager-Offline-Setup.exe)**
+**[下載一鍵離線安裝檔 2.1.12（含模組包 2.0.18）](https://github.com/coyotewolf/icarus-clientpack-updates-v2/releases/download/content-2026121815/ICARUS-Manager-Offline-Setup.exe)**
+
+### BreedingTool 繁殖牆板與掃描器
+
+- 牆板與掃描器會重用動物頭像，減少切頁、重新開啟及重複同步時的取圖。換配對或重新發布時會更新頭像。
+- 關閉面板後仍會取樣妊娠進度。重新開啟時依有效進度估算剩餘時間，暫停時等待新資料。
+- 請搭配專用伺服器 BreedingTool 1.2.8，讓同組配對重新發布時也能刷新。專用伺服器會略過不需要的頭像生成。
 
 ### MiniMapa 深層礦點與大地圖
 
@@ -21,7 +27,7 @@ Windows x64 · 繁體中文 · 遊戲 3.1.2.161811（Steam 27490282）
 - 加入啟用 Stack More 的主機請使用完整版，先確認主機與玩家皆已更新。停用或改用精簡版前請備份，將新增堆疊拆回單件並用完整理魚。
 - 已連結 Steam 並開啟自動更新的玩家，下次從 Steam 啟動時會檢查新版。也可關閉遊戲後在管理器按「檢查更新」。只更新模組包需管理器 2.1.10 或更新版本。
 
-[模組包 2.0.17](https://github.com/coyotewolf/icarus-clientpack-updates-v2/releases/tag/content-2026121814) · [附件 SHA-256](https://github.com/coyotewolf/icarus-clientpack-updates-v2/blob/main/SHA256SUMS-v2.txt)
+[模組包 2.0.18](https://github.com/coyotewolf/icarus-clientpack-updates-v2/releases/tag/content-2026121815) · [附件 SHA-256](https://github.com/coyotewolf/icarus-clientpack-updates-v2/blob/main/SHA256SUMS-v2.txt)
 
 ## 歷史版本
 
