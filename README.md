@@ -2,6 +2,16 @@
 
 Windows x64 · 繁體中文 · 遊戲 3.1.2.161811（Steam 27490282）
 
+## 管理器 2.1.14 與模組包 2.0.20
+
+**[下載一鍵離線安裝檔 2.1.14（含模組包 2.0.20）](https://github.com/coyotewolf/icarus-clientpack-updates-v2/releases/download/content-2026121817/ICARUS-Manager-Offline-Setup.exe)**
+
+管理器 2.1.14 會備份並移出已知的重複繁中檔，保護未知的自訂翻譯。請先更新管理器，再套用模組包 2.0.20。
+
+完整和精簡模式均更新繁中內容，包括幼年潛行獸的譯名。完整模式修正長牙象解鎖放牧後的選單狀態，送出指令前重新核對每隻坐騎的資格及所有權。
+
+離線更新交易已驗證。Steam 自動安裝、遊戲內放牧及幀時間尚未完成實測。
+
 ## 管理器 2.1.13 與模組包 2.0.19
 
 **[下載一鍵離線安裝檔 2.1.13（含模組包 2.0.19）](https://github.com/coyotewolf/icarus-clientpack-updates-v2/releases/download/content-2026121816/ICARUS-Manager-Offline-Setup.exe)**
