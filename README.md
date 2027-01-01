@@ -2,7 +2,15 @@
 
 Windows x64 · 繁體中文 · 遊戲 3.1.3.161830（Steam 27496592）
 
-## 管理器 2.1.15 與模組包 2.0.23
+## 繁殖排名修正 2.0.24
+
+**[下載一鍵離線安裝檔](https://github.com/coyotewolf/icarus-clientpack-updates-v2/releases/download/content-2026121821/ICARUS-Manager-Offline-Setup.exe)**
+
+修正完整模式下繁殖建議在背景完成排名後，重新開啟面板仍顯示計算中的問題。保留現有結果，重新開啟時刷新顯示。
+
+管理器維持 2.1.15，精簡模式維持原功能。已通過離線升級及回退測試，遊戲內及逐幀效能尚未驗證。
+
+## 歷史版本 2.0.23
 
 **[下載一鍵離線安裝檔](https://github.com/coyotewolf/icarus-clientpack-updates-v2/releases/download/content-2026121820/ICARUS-Manager-Offline-Setup.exe)**
 
