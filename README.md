@@ -1,8 +1,16 @@
 # ICARUS 客戶端管理器 V2
 
-Windows x64 · 繁體中文 · 遊戲 3.1.2.161811（Steam 27490282）
+Windows x64 · 繁體中文 · 遊戲 3.1.3.161830（Steam 27496592）
 
-## 管理器 2.1.14 與模組包 2.0.20
+## Week 265 模組包 2.0.21
+
+**[下載一鍵離線安裝檔 2.1.14（含模組包 2.0.21）](https://github.com/coyotewolf/icarus-clientpack-updates-v2/releases/download/content-2026121818/ICARUS-Manager-Offline-Setup.exe)**
+
+支援 ICARUS Week 265（3.1.3.161830）。完整及精簡模式都保留本週新增的兩款背包與製作資料。請先更新遊戲，使用管理器 2.1.14，維持與伺服器相符的模式。
+
+兩種模式均已在隔離環境驗證更新、故障還原和重試。精簡模式在過長的安裝路徑可能更新失敗。尚未實測遊戲內製作、穿戴及幀時間。
+
+## 歷史版本 2.0.20（3.1.2.161811）
 
 **[下載一鍵離線安裝檔 2.1.14（含模組包 2.0.20）](https://github.com/coyotewolf/icarus-clientpack-updates-v2/releases/download/content-2026121817/ICARUS-Manager-Offline-Setup.exe)**
 
