@@ -2,7 +2,15 @@
 
 Windows x64 · 繁體中文 · 遊戲 3.1.3.161830（Steam 27496592）
 
-## Week 265 模組包 2.0.21
+## 繁殖顧問更新 2.0.22
+
+**[下載一鍵離線安裝檔 2.1.14（含模組包 2.0.22）](https://github.com/coyotewolf/icarus-clientpack-updates-v2/releases/download/content-2026121819/ICARUS-Manager-Offline-Setup.exe)**
+
+完整模式的繁殖顧問改用分段計算，關閉面板後仍可繼續排名。返回面板可查看結果，配對選擇按角色與世界核對。動物資料首次載入後優先更新變動項目，資料缺段時請手動重整。
+
+建議專服搭配繁殖模組 1.2.9。精簡模式維持原功能，不會啟用繁殖工具。管理器維持 2.1.14。本次已核對離線計算與封裝，遊戲內幀時間及多人同步尚待驗證。
+
+## 歷史版本 2.0.21（Week 265）
 
 **[下載一鍵離線安裝檔 2.1.14（含模組包 2.0.21）](https://github.com/coyotewolf/icarus-clientpack-updates-v2/releases/download/content-2026121818/ICARUS-Manager-Offline-Setup.exe)**
 
