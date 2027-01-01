@@ -2,7 +2,17 @@
 
 Windows x64 · 繁體中文 · 遊戲 3.1.3.161830（Steam 27496592）
 
-## 繁殖顧問更新 2.0.22
+## 管理器 2.1.15 與模組包 2.0.23
+
+**[下載一鍵離線安裝檔](https://github.com/coyotewolf/icarus-clientpack-updates-v2/releases/download/content-2026121820/ICARUS-Manager-Offline-Setup.exe)**
+
+新增管理器在開啟更新紀錄時自動取得已驗簽的版本紀錄，離線時沿用上次成功讀取的內容。
+補上模組包 2.0.17 至 2.0.22 的更新紀錄。
+
+修正完整模式下的自行覓食指令。混選長牙象、長毛象及其他動物時，逐隻核對資格與所有權。
+請先更新管理器至 2.1.15。精簡模式維持原功能。此版已做離線驗證，尚未完成遊戲內與逐幀驗收。
+
+## 歷史版本 2.0.22（繁殖顧問）
 
 **[下載一鍵離線安裝檔 2.1.14（含模組包 2.0.22）](https://github.com/coyotewolf/icarus-clientpack-updates-v2/releases/download/content-2026121819/ICARUS-Manager-Offline-Setup.exe)**
 
