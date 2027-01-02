@@ -2,7 +2,21 @@
 
 Windows x64 · 繁體中文 · 遊戲 3.1.3.161830（Steam 27496592）
 
-## 繁殖排名修正 2.0.24
+## 管理器 2.1.16 與模組包 2.0.25
+
+**[下載一鍵離線安裝檔](https://github.com/coyotewolf/icarus-clientpack-updates-v2/releases/download/content-2026121822/ICARUS-Manager-Offline-Setup.exe)** · [只更新管理器](https://github.com/coyotewolf/icarus-clientpack-updates-v2/releases/download/manager-v2.1.16/ICARUS-Manager-Setup.exe)
+
+需要客戶端管理器 2.1.16 或更新版本。繁殖及寵物功能適用完整模式，小地圖沿用原有選裝設定。
+
+- 優化完整模式的繁殖建議，改用獨立背景執行緒運算排名，無需啟動 AdvisorHost.exe。
+- 修正背景排名完成後重新開啟面板仍看不到結果的問題。
+- 更新繁殖工具的繁中屬性和血統用詞。
+- 新增小地圖「不限範圍」選項，關閉後恢復原有圈外距離。
+- 調整寵物頁的個體資訊、按鈕間距與版面。
+
+本次已進行離線整合與回退驗證，遊戲內操作及逐幀效能仍待實測。
+
+## 歷史版本 2.0.24
 
 **[下載一鍵離線安裝檔](https://github.com/coyotewolf/icarus-clientpack-updates-v2/releases/download/content-2026121821/ICARUS-Manager-Offline-Setup.exe)**
 
